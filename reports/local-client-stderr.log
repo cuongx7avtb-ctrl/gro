@@ -1,0 +1,35 @@
+Java HotSpot(TM) 64-Bit Server VM warning: The Windows job object has enabled multiple processor groups (2) but the UseAllWindowsProcessorGroups flag is off. Some processors might not be used.
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+Java HotSpot(TM) 64-Bit Server VM warning: The Windows job object has enabled multiple processor groups (2) but the UseAllWindowsProcessorGroups flag is off. Some processors might not be used.
+paint
+java.lang.NullPointerException: Cannot read field "c" because "this.H" is null
+	at gro.vdtt_ak.a(vdtt_ak.java:34)
+	at gro.vdtt_ja.<init>(vdtt_ja.java:8)
+	at gro.Controller.d(Controller.java:1602)
+	at gro.Controller.a(Controller.java:131)
+	at gro.Session.b(Session.java:537)
+	at gro.Session.a(Session.java:504)
+	at gro.Session.a(Session.java:726)
+	at gro.TRecvMessage.run(TRecvMessage.java:16)
+java.lang.NullPointerException: Cannot read field "c" because "this.H" is null
+	at gro.vdtt_ak.a(vdtt_ak.java:34)
+	at gro.vdtt_ja.<init>(vdtt_ja.java:8)
+	at gro.Controller.d(Controller.java:1602)
+	at gro.Controller.a(Controller.java:131)
+	at gro.Session.b(Session.java:537)
+	at gro.Session.a(Session.java:504)
+	at gro.Session.a(Session.java:726)
+	at gro.TRecvMessage.run(TRecvMessage.java:16)
+paint
+java.lang.NullPointerException: Cannot read field "c" because "this.H" is null
+	at gro.vdtt_ak.a(vdtt_ak.java:34)
+	at gro.vdtt_ja.<init>(vdtt_ja.java:8)
+	at gro.Controller.d(Controller.java:1602)
+	at gro.Controller.a(Controller.java:131)
+	at gro.Session.b(Session.java:537)
+	at gro.Session.a(Session.java:504)
+	at gro.Session.a(Session.java:726)
+	at gro.TRecvMessage.run(TRecvMessage.java:16)

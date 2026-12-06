@@ -1,0 +1,5 @@
+Listening on /127.0.0.1:56714
+Session ended before startup completed or response could be sent.
+Accepted startup (-127, -113)
+Accepted startup (-127, -113)
+PASS: original socket/message interoperability, frame variants, malformed input, disconnect and reconnect

@@ -1,0 +1,10 @@
+Created default account 'admin' with password 'admin123'
+Listening on /127.0.0.1:61889
+Session ended: Truncated frame
+Accepted startup (-127, -113)
+Login attempt for user 'admin'
+Login attempt for user 'admin'
+Accepted startup (-127, -113)
+Login attempt for user 'admin'
+Login attempt for user 'admin'
+PASS: original socket/message interoperability, frame variants, malformed input, login accept and reject
